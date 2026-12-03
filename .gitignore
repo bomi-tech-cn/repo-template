@@ -1,0 +1,39 @@
+# 环境与密钥
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*凭证*
+*密码*
+secrets/
+credentials/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Node
+node_modules/
+dist/
+build/
+.next/
+*.log
+
+# 数据与产物
+*.sqlite
+*.sqlite3
+*.db
+data/
+output/
+uploads/
+
+# macOS
+.DS_Store
